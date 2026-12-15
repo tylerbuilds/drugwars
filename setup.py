@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-import sys, requests
+import sys
 from setuptools import setup, find_packages
 
 setup(
@@ -15,7 +15,6 @@ setup(
     packages=find_packages(),
     install_requires=[
         'terminaltables',
-        'requests'
     ],
     license='GNU General Public License v3 (GPLv3) (GPL)',
     zip_safe=True,
